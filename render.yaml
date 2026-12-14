@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: gatekeeper-api-management
+    runtime: docker
+    dockerfilePath: api-management-service/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8081
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
+      - key: SECURITY_JWT_SECRET
+        generateValue: true
