@@ -1,0 +1,12 @@
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\client\ManagementApiClient.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\config\KafkaConfig.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\config\SecurityConfig.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\controller\HealthController.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\dto\GatewayRoute.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\dto\HeaderRule.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\dto\LoginRequest.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\dto\LoginResponse.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\dto\responseDto\HealthResponse.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\event\ConfigurationEventConsumer.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\service\GatewayConfigurationLoader.java
+C:\Users\ayush\Desktop\Smart-gateway-project\gatekeeper\smart-gateway-service\src\main\java\in\coderarmy\gatekeeper\gateway\SmartGatewayServiceApplication.java

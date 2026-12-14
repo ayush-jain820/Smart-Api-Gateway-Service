@@ -1,0 +1,4 @@
+in\coderarmy\gatekeeper\analytics\AnalyticsServiceApplication.class
+in\coderarmy\gatekeeper\analytics\dto\responseDto\HealthResponse.class
+in\coderarmy\gatekeeper\analytics\config\SecurityConfig.class
+in\coderarmy\gatekeeper\analytics\controller\HealthController.class

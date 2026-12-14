@@ -1,0 +1,13 @@
+in\coderarmy\gatekeeper\gateway\dto\GatewayRoute.class
+in\coderarmy\gatekeeper\gateway\dto\responseDto\HealthResponse.class
+in\coderarmy\gatekeeper\gateway\config\KafkaConfig.class
+in\coderarmy\gatekeeper\gateway\config\SecurityConfig.class
+in\coderarmy\gatekeeper\gateway\dto\LoginRequest.class
+in\coderarmy\gatekeeper\gateway\service\GatewayConfigurationLoader.class
+in\coderarmy\gatekeeper\gateway\client\ManagementApiClient$1.class
+in\coderarmy\gatekeeper\gateway\dto\HeaderRule.class
+in\coderarmy\gatekeeper\gateway\SmartGatewayServiceApplication.class
+in\coderarmy\gatekeeper\gateway\event\ConfigurationEventConsumer.class
+in\coderarmy\gatekeeper\gateway\client\ManagementApiClient.class
+in\coderarmy\gatekeeper\gateway\dto\LoginResponse.class
+in\coderarmy\gatekeeper\gateway\controller\HealthController.class
